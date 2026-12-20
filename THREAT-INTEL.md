@@ -1,6 +1,6 @@
 # 🛡️ Threat Intelligence Feed
 
-> Last updated: **December 19, 2026 at 13:53 UTC**  
+> Last updated: **December 20, 2026 at 14:07 UTC**  
 
 > Auto-updated daily via GitHub Actions.
 
@@ -82,6 +82,18 @@ Google said today it worked with industry partners to dismantle a botnet made up
 
 ## 💻 Bleeping Computer
 
+### [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+📅 December 19, 2026
+
+Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
+
+
+### [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+📅 December 19, 2026
+
+Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]
+
+
 ### [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 📅 December 18, 2026
 
@@ -128,18 +140,6 @@ Deloitte, one of the world's largest accounting firms, revealed earlier this wee
 📅 December 18, 2026
 
 SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]
-
-
-### [1Password links November security breach to fake job interview](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
-📅 December 18, 2026
-
-1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]
-
-
-### [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-📅 December 17, 2026
-
-Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]
 
 
 ---
